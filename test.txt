@@ -1,0 +1,4 @@
+
+Schema  =>  Define the structure
+Using Schema => Make Model
+Using Model  => Do CRUD Operations
